@@ -1,0 +1,100 @@
+/*
+ * styles.css
+ * Contains all the CSS rules for the new sticky header and general page layout.
+ */
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    /* IMPORTANT: Add padding-top to the body equal to the header's height (80px) 
+       to prevent content from hiding underneath the fixed header. */
+    padding-top: 80px; 
+}
+
+/* --- STICKY HEADER STYLES --- */
+
+.main-header {
+    /* KEY PROPERTY: Makes the header stick to the viewport */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px; /* Define a height */
+    
+    /* Layout and Aesthetics */
+    background-color: #333333; /* Dark background */
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Ensure it stays above other content */
+    
+    /* Flexbox for internal layout */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffd700; /* Gold color for logo */
+}
+
+.nav-links a {
+    color: #cccccc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.cta-button {
+    background-color: #ffd700; /* Gold button */
+    color: #333333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.cta-button:hover {
+    background-color: #e6c500;
+}
+
+.cta-button:active {
+    transform: scale(0.98);
+}
+
+/* --- PAGE CONTENT STYLES --- */
+
+.content-wrapper {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 50px;
+    padding: 20px;
+    border-left: 5px solid #ffd700;
+    background-color: #fafafa;
+    border-radius: 4px;
+}
+
+h1, h2 {
+    color: #333333;
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.6;
+    color: #555555;
+}
